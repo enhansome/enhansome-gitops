@@ -15,8 +15,8 @@
             "id": 120896210,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T13:14:25Z",
-            "open_issues": 4534,
+            "last_commit": "2026-11-28T10:06:17Z",
+            "open_issues": 4532,
             "owner": "argoproj",
             "repo": "argo-cd",
             "stars": 24709,
@@ -57,7 +57,7 @@
             "open_issues": 256,
             "owner": "fluxcd",
             "repo": "flux2",
-            "stars": 8554,
+            "stars": 8563,
             "topics": [
               "continuous-delivery",
               "gitops",
@@ -85,7 +85,7 @@
             "open_issues": 417,
             "owner": "fluxcd",
             "repo": "flagger",
-            "stars": 5439,
+            "stars": 5440,
             "topics": [
               "ab-testing",
               "aws-appmesh",
@@ -181,7 +181,7 @@
             "open_issues": 30,
             "owner": "Sceptre",
             "repo": "sceptre",
-            "stars": 1534,
+            "stars": 1533,
             "topics": [
               "aws",
               "cloud",
@@ -206,7 +206,7 @@
             "id": 342592099,
             "language": "MDX",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T04:39:15Z",
+            "last_commit": "2026-11-28T04:24:36Z",
             "open_issues": 161,
             "owner": "weaveworks",
             "repo": "weave-gitops",
@@ -259,7 +259,7 @@
             "id": 1013641879,
             "language": "Ruby",
             "license": "MIT",
-            "last_commit": "2026-11-27T14:36:14Z",
+            "last_commit": "2026-11-28T14:29:22Z",
             "open_issues": 3,
             "owner": "stevius10",
             "repo": "Proxmox-GitOps",
@@ -466,10 +466,10 @@
                 "language": "Go",
                 "license": "MPL-2.0",
                 "last_commit": "2026-11-23T16:53:10Z",
-                "open_issues": 483,
+                "open_issues": 484,
                 "owner": "getsops",
                 "repo": "sops",
-                "stars": 23885,
+                "stars": 23892,
                 "topics": [
                   "aws",
                   "azure",
@@ -500,7 +500,7 @@
                 "open_issues": 72,
                 "owner": "bitnami",
                 "repo": "sealed-secrets",
-                "stars": 9360,
+                "stars": 9362,
                 "topics": [
                   "devops-workflow",
                   "encrypt-secrets",
@@ -699,7 +699,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T18:59:50.314Z",
+    "last_updated": "2026-11-28T17:33:58.907Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list for awesome GitOps resources",
