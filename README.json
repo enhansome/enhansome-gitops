@@ -15,11 +15,11 @@
             "id": 120896210,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T21:54:36Z",
-            "open_issues": 4532,
+            "last_commit": "2026-12-02T06:11:28Z",
+            "open_issues": 4531,
             "owner": "argoproj",
             "repo": "argo-cd",
-            "stars": 24725,
+            "stars": 24734,
             "topics": [
               "argo",
               "argo-cd",
@@ -53,11 +53,11 @@
             "id": 258469100,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T11:17:24Z",
-            "open_issues": 256,
+            "last_commit": "2026-12-01T00:56:13Z",
+            "open_issues": 260,
             "owner": "fluxcd",
             "repo": "flux2",
-            "stars": 8567,
+            "stars": 8570,
             "topics": [
               "continuous-delivery",
               "gitops",
@@ -85,7 +85,7 @@
             "open_issues": 418,
             "owner": "fluxcd",
             "repo": "flagger",
-            "stars": 5440,
+            "stars": 5441,
             "topics": [
               "ab-testing",
               "aws-appmesh",
@@ -206,7 +206,7 @@
             "id": 342592099,
             "language": "MDX",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T03:51:28Z",
+            "last_commit": "2026-12-01T11:20:44Z",
             "open_issues": 161,
             "owner": "weaveworks",
             "repo": "weave-gitops",
@@ -218,6 +218,36 @@
               "gitops",
               "k8s",
               "ui"
+            ]
+          },
+          "first_seen": "2026-08-28T20:51:14.129Z"
+        },
+        {
+          "node_type": "item",
+          "title": "Proxmox-GitOps",
+          "description": "Self-contained GitOps framework for LXC-based container automation on Proxmox VE.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "IaC Automation Framework for Linux Containers (LXC) on Proxmox VE.",
+            "homepage": "http://demo.gitops.pm",
+            "id": 1013641879,
+            "language": "Ruby",
+            "license": "MIT",
+            "last_commit": "2026-12-01T18:19:17Z",
+            "open_issues": 3,
+            "owner": "stevius10",
+            "repo": "Proxmox-GitOps",
+            "stars": 641,
+            "topics": [
+              "automation",
+              "container",
+              "devops",
+              "gitops",
+              "iac",
+              "lxc",
+              "proxmox",
+              "pve"
             ]
           },
           "first_seen": "2026-08-28T20:51:14.129Z"
@@ -243,36 +273,6 @@
               "gitops",
               "helm",
               "legacy"
-            ]
-          },
-          "first_seen": "2026-08-28T20:51:14.129Z"
-        },
-        {
-          "node_type": "item",
-          "title": "Proxmox-GitOps",
-          "description": "Self-contained GitOps framework for LXC-based container automation on Proxmox VE.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "IaC Automation Framework for Linux Containers (LXC) on Proxmox VE.",
-            "homepage": "http://demo.gitops.pm",
-            "id": 1013641879,
-            "language": "Ruby",
-            "license": "MIT",
-            "last_commit": "2026-11-30T16:58:22Z",
-            "open_issues": 2,
-            "owner": "stevius10",
-            "repo": "Proxmox-GitOps",
-            "stars": 621,
-            "topics": [
-              "automation",
-              "container",
-              "devops",
-              "gitops",
-              "iac",
-              "lxc",
-              "proxmox",
-              "pve"
             ]
           },
           "first_seen": "2026-08-28T20:51:14.129Z"
@@ -469,7 +469,7 @@
                 "open_issues": 484,
                 "owner": "getsops",
                 "repo": "sops",
-                "stars": 23932,
+                "stars": 23949,
                 "topics": [
                   "aws",
                   "azure",
@@ -496,11 +496,11 @@
                 "id": 92702519,
                 "language": "Go",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T01:03:50Z",
-                "open_issues": 71,
+                "last_commit": "2026-12-01T21:00:48Z",
+                "open_issues": 73,
                 "owner": "bitnami",
                 "repo": "sealed-secrets",
-                "stars": 9365,
+                "stars": 9368,
                 "topics": [
                   "devops-workflow",
                   "encrypt-secrets",
@@ -578,8 +578,8 @@
                 "id": 204312226,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-29T08:16:46Z",
-                "open_issues": 15,
+                "last_commit": "2026-12-01T02:54:17Z",
+                "open_issues": 16,
                 "owner": "ricoberger",
                 "repo": "vault-secrets-operator",
                 "stars": 689,
@@ -699,7 +699,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T22:37:42.266Z",
+    "last_updated": "2026-12-02T06:56:26.892Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list for awesome GitOps resources",
